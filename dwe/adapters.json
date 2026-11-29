@@ -43,5 +43,10 @@
     "url": "https://github.com/ponderdwe/dwe_portal",
     "type": "git",
     "name": "portal"
+  },
+  "dwe_opa": {
+    "url": "https://github.com/ponderdwe/dwe_opa",
+    "type": "git",
+    "name": "opa"
   }
 }
